@@ -1,0 +1,10 @@
+![](https://media.licdn.com/mpr/mpr/AAEAAQAAAAAAAAP2AAAAJDMwMTJjMGQxLWE2ODctNDM3YS05NTNjLTYzYWY4ZjYwMTM1NA.png)
+
+Nowadays, a department is not working in isolation rather shift their focus on the flexible working model. Gone are the days when the department uses traditional models to work on a project. Nowadays, the departments in a company are interlinked with each other and that is why it results in the rise of network team which in a way helps the employees to grow in a particular department. Working as a team always gives an added advantage to grow in a wide circumference. Let’s discuss the point how they grow as a network team:
+
+1. Interact with business development- They interact with business development team to know the exact work process of the team. It will help your business to grow through knowledge transfer. One department will transfer the good amount of knowledge to another department to grow bigger.
+1. Creative ideas take place often and this increase the level of creativity. This will enhance the better productivity of the business and it will grow big in your business and ensure great help in the long run.
+1. Resource utilization is another important factor that will give the departments the confidence to win over the challenges. In a way, it also cuts down the cost of the training process internally.
+1. They interact with technology and operations team to perform the best with the use of the latest technology. So, the team can deliver the best result towards the goal.
+
+In [recruitment and selection](https://www.globalhunt.in/post-your-requirements.html) process, the people will recruit candidates from diverse backgrounds to get the ultimate benefit of the entire team. In a way, it will help the business to grow.  The HR department should start the thorough process and it will effectively help the employers to hire those staffs for a complete growth of the business. 
